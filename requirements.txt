@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy>=2.0
+pydantic[email]>=2.0
+PyJWT
+pwdlib[argon2]
+python-multipart
+python-dotenv
+anyio
+pytest
+httpx
